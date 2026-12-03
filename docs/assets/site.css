@@ -1,0 +1,9 @@
+/* Innata: header, language picker and footer. No outside requests. */
+.innata-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.5rem;background:#fff;}
+.innata-logo img{height:64px;width:auto;display:block;}
+.innata-menu a{margin:0 .6rem;text-decoration:none;color:#333;text-transform:uppercase;letter-spacing:.05em;}
+.innata-lang{position:absolute;top:.8rem;right:1.5rem;z-index:10;display:flex;gap:.6rem;align-items:center;}
+.innata-lang a{display:inline-flex;align-items:center;gap:.3rem;text-decoration:none;color:#333;font-size:.9rem;}
+.innata-lang img{border:1px solid #ccc;}
+.innata-lang a[aria-current="true"]{font-weight:bold;text-decoration:underline;}
+.innata-footer{text-align:center;padding:2rem 1rem;font-size:.9rem;color:#555;}
