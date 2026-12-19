@@ -9,3 +9,11 @@
 .innata-footer{text-align:center;padding:2rem 1rem;font-size:.9rem;color:#555;}
 /* Kathlien portrait: clip the white JPEG corners to a circle, like the live Weebly page. */
 img[src*="kathlien"]{border-radius:50%;}
+/* Pages without a banner: no teal top line (theme draws it with .no-banner #header). */
+.no-banner #header{border-top:0 !important;}
+/* Mailchimp newsletter form: same font and a readable size as the rest of the site. */
+#mc_embed_signup,#mc_embed_signup *{font-family:'Montserrat',sans-serif !important;}
+#mc_embed_signup{font-size:16px !important;line-height:1.5 !important;}
+#mc_embed_signup label,#mc_embed_signup .mc-field-group label{font-size:16px !important;color:#3f3f3f !important;}
+#mc_embed_signup input[type=email],#mc_embed_signup input[type=text]{font-size:16px !important;padding:8px 10px !important;}
+#mc_embed_signup input[type=submit],#mc_embed_signup button{font-size:14px !important;}
