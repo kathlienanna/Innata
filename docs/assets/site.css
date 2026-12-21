@@ -15,3 +15,28 @@
 #mc_embed_signup label,#mc_embed_signup .mc-field-group label{font-size:16px !important;color:#3f3f3f !important;}
 #mc_embed_signup input[type=email],#mc_embed_signup input[type=text]{font-size:16px !important;padding:8px 10px !important;}
 #mc_embed_signup input[type=submit],#mc_embed_signup button{font-size:14px !important;}
+/* Phone menu: the button opens the normal menu. No script needed. */
+.innata-menu-toggle,.innata-menu-button{display:none;}
+@media (max-width:767px){
+#header,#header .header-wrap{overflow:visible !important;}
+#header .logo{text-align:left !important;padding:0 !important;}
+#header .logo > span{padding:0 0 0 14px !important;}
+.innata-lang{right:54px;gap:.45rem;}
+.innata-lang a{font-size:.8rem;gap:.2rem;}
+.innata-lang img{width:18px;height:12px;}
+.innata-menu-toggle{display:block;position:absolute;top:8px;right:4px;width:44px;height:44px;margin:0;opacity:0;z-index:12;cursor:pointer;}
+.innata-menu-button{display:block;position:absolute;top:8px;right:4px;width:44px;height:44px;z-index:11;}
+.innata-menu-button span,.innata-menu-button:before,.innata-menu-button:after{content:"";position:absolute;left:10px;width:24px;height:3px;background:#097574;transition:transform .2s,opacity .2s;}
+.innata-menu-button:before{top:13px;}
+.innata-menu-button span{top:20px;}
+.innata-menu-button:after{top:27px;}
+.innata-menu-toggle:checked + .innata-menu-button span{opacity:0;}
+.innata-menu-toggle:checked + .innata-menu-button:before{transform:translateY(7px) rotate(45deg);}
+.innata-menu-toggle:checked + .innata-menu-button:after{transform:translateY(-7px) rotate(-45deg);}
+.innata-menu-toggle:focus-visible + .innata-menu-button{outline:2px solid #24678d;}
+.innata-menu-toggle:checked ~ #nav{display:block !important;position:absolute;top:60px;left:0;right:0;width:auto;margin:0;padding:.5rem 0;background:#fff;box-shadow:0 6px 10px rgba(30,30,30,.18);z-index:11;}
+#nav:before{display:none !important;}
+#nav ul,#nav li{display:block !important;float:none !important;width:auto !important;margin:0 !important;padding:0 !important;text-align:left;}
+#nav .wsite-menu-item{display:block !important;padding:.9rem 14px !important;font-size:14px !important;line-height:1.3;}
+}
+@media (max-width:359px){.innata-lang{right:50px;gap:.3rem;}.innata-lang a{font-size:.7rem;}.innata-lang img{width:15px;height:10px;}#header #wsite-title{font-size:24px !important;}}
