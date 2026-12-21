@@ -7,8 +7,6 @@
 .innata-lang img{border:1px solid #ccc;}
 .innata-lang a[aria-current="true"]{font-weight:bold;text-decoration:underline;}
 .innata-footer{text-align:center;padding:2rem 1rem;font-size:.9rem;color:#555;}
-/* Kathlien portrait: clip the white JPEG corners to a circle, like the live Weebly page. */
-img[src*="kathlien"]{border-radius:50%;}
 /* Pages without a banner: no teal top line (theme draws it with .no-banner #header). */
 .no-banner #header{border-top:0 !important;}
 /* Mailchimp newsletter form: same font and a readable size as the rest of the site. */
